@@ -29,10 +29,17 @@ docs/
     └── apps/<Slug>/       Icons and screenshots for each app
 templates/                 Not published. Copy these to add an app
 ├── app.md
-└── privacy.md
+├── privacy.md
+└── NEW_ENTRY_PROMPT.md    Prompt for an AI assistant to create or update an entry
 ```
 
 ## Add a new app
+
+**With an AI assistant:** open the app's own project in Claude (or similar), paste
+[`templates/NEW_ENTRY_PROMPT.md`](templates/NEW_ENTRY_PROMPT.md), and fill in its *Inputs*. It reads the app's
+source, writes both files, and reports what it couldn't confirm.
+
+**By hand:**
 
 1. Pick a slug with no spaces, e.g. `MyApp`. It becomes the URL, so keep it once published.
 2. Copy `templates/app.md` to `docs/_apps/MyApp.md` and fill it in.

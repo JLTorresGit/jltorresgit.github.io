@@ -1,0 +1,181 @@
+---
+title: Shopping Butler — Privacy policy
+layout: privacy
+app: ShoppingButler
+---
+
+# Shopping Butler — Privacy policy
+
+*Effective November 27, 2026* · [Español](#shopping-butler--política-de-privacidad)
+
+Shopping Butler is an Android app that records your grocery tickets, keeps each product's price history and builds
+your shopping list from what you usually buy. It was made by one developer and keeps your data on your phone. It has
+no account, no ads and no analytics.
+
+## What the app stores, and where
+
+Everything you enter stays **on your phone**, in the app's private storage:
+
+- your stores: name, chain, address, notes, favorites, and the location you mark while at the store,
+- your products and categories: name, brand, size, category, barcodes, other names and photos,
+- your tickets: date, store, items, quantities, prices, discounts and notes,
+- your shopping list, monthly budgets, price alerts and your answers to suggestions (snoozed or don't suggest),
+- your settings: the daily notice, the price-alert percentage and how the list is grouped,
+- map tiles already downloaded, kept as a cache so the map loads faster.
+
+The app makes no automatic copies of your data, and nothing is cleared when you close it.
+
+Shopping Butler has **no account and no server**. Nothing you enter is sent to the developer or to anyone else.
+
+## Network, ads and analytics
+
+- The app uses the internet **only to show the store map**. It downloads the map from
+  [OpenFreeMap](https://openfreemap.org) (`tiles.openfreemap.org`), which receives your IP address and the area of the
+  map you are looking at, never your data.
+- The barcode scanner and your location come from **Google Play services** on your phone. Google may download the
+  scanner the first time you use it. The app receives only the scanned code. Google handles this under its own terms.
+- **Adding items by voice** hands the recording to your phone's speech recognition service, which returns the text.
+  That service may work online, under its own terms. Shopping Butler doesn't record audio itself.
+- There are **no ads, no analytics and no tracking** of any kind.
+- The email and web links in About open your own email app or browser, and CSV exports go where you choose.
+  Shopping Butler doesn't send anything itself.
+
+## Permissions
+
+- **Location (precise or approximate)**, optional: used when you tap **Mark location here** on a store, which is
+  also when the app asks for it. If you already allowed it, a new ticket uses your last known position to preselect
+  the nearest store. Never in the background. The app works without it.
+- **Notifications** (Android 13 and later), optional: for a daily notice, around 9:00, about products you are
+  probably running out of. The app asks for it only when you turn the notice on in Settings. On Android 12 and earlier
+  the notice is on unless you turn it off in Settings.
+- **Internet, network state and Wi-Fi state**: for the map. The Wi-Fi permission comes with the map library, which
+  uses it to check the connection. It isn't used to find where you are.
+- **Run at startup, keep awake and foreground service**: added by Android's WorkManager library so the daily check
+  for suggestions keeps its schedule after a restart. The app doesn't run anything visible in the background.
+- **Photos:** product photos use your phone's camera app or the system photo picker, so the app has no camera or
+  photo permission. Only the picture you take or choose reaches the app.
+- **Files:** CSV exports use Android's file picker. The app only writes the files you pick, where you pick them.
+
+## Home-screen widget
+
+If you add the widget, it shows your pending shopping list items on your home screen, where anyone who sees your
+phone can read them.
+
+## Backups
+
+- Android's automatic **cloud backup is turned off** for Shopping Butler, so nothing goes to your Google account.
+- On Android 12 and later, when you move to a new phone with Android's **device-to-device transfer**, the app's data
+  and photos can move with it. On Android 11 and earlier they don't.
+- CSV files you export are saved where you choose, for example Google Drive. Once there, they are handled by that
+  service under its own privacy terms.
+
+## Your control
+
+You can edit or delete any of your data, export your tickets and products to CSV, turn the daily notice off in
+Settings and remove the location or notification permission in Android's settings at any time. Uninstalling
+Shopping Butler, or clearing its storage in Android's settings, deletes everything it stored on the phone. Files you
+exported elsewhere stay where you saved them.
+
+## Children
+
+Shopping Butler is a general-purpose app and isn't directed at children. It collects no personal data from anyone.
+
+## Changes
+
+If this policy changes, the new version is published on this page with a new effective date.
+
+## Contact
+
+Questions about privacy: [jltorres@mexicomail.com](mailto:jltorres@mexicomail.com)
+
+---
+
+# Shopping Butler — Política de privacidad
+
+*Vigente desde el 27 de noviembre de 2026* · [English](#shopping-butler--privacy-policy)
+
+Shopping Butler es una app para Android que registra tus tickets del súper, guarda el historial de precios de cada
+producto y arma tu lista de compras según lo que sueles comprar. La hizo un solo desarrollador y guarda tus datos en
+tu teléfono. No tiene cuentas, ni anuncios, ni analíticas.
+
+## Qué guarda la app y dónde
+
+Todo lo que capturas se queda **en tu teléfono**, en el almacenamiento privado de la app:
+
+- tus tiendas: nombre, cadena, dirección, notas, favoritas y la ubicación que marques estando en la tienda,
+- tus productos y categorías: nombre, marca, contenido, categoría, códigos de barras, otros nombres y fotos,
+- tus tickets: fecha, tienda, artículos, cantidades, precios, descuentos y notas,
+- tu lista de compras, presupuestos mensuales, alertas de precio y tus respuestas a las sugerencias (pospuestas o no
+  sugerir),
+- tus ajustes: el aviso diario, el porcentaje de alerta de precio y cómo se agrupa la lista,
+- los mosaicos del mapa que ya se descargaron, guardados como caché para que el mapa cargue más rápido.
+
+La app no hace copias automáticas de tus datos y no borra nada al cerrarla.
+
+Shopping Butler **no tiene cuentas ni servidor**. Nada de lo que capturas se envía al desarrollador ni a nadie más.
+
+## Red, anuncios y analíticas
+
+- La app usa internet **solo para mostrar el mapa de tiendas**. Descarga el mapa de
+  [OpenFreeMap](https://openfreemap.org) (`tiles.openfreemap.org`), que recibe tu dirección IP y la zona del mapa que
+  estás viendo, nunca tus datos.
+- El escáner de códigos de barras y tu ubicación los proporciona **Google Play services** en tu teléfono. Google puede
+  descargar el escáner la primera vez que lo usas. La app solo recibe el código escaneado. Google lo maneja según sus
+  propias condiciones.
+- **Agregar artículos por voz** entrega lo que dices al servicio de reconocimiento de voz de tu teléfono, que regresa
+  el texto. Ese servicio puede funcionar en línea, según sus propias condiciones. Shopping Butler no graba audio por sí
+  misma.
+- **No hay anuncios, ni analíticas, ni rastreo** de ningún tipo.
+- Los enlaces de correo y web de Acerca de abren tu propia app de correo o tu navegador, y los archivos CSV que
+  exportas van a donde tú eliges. Shopping Butler no envía nada por sí misma.
+
+## Permisos
+
+- **Ubicación (precisa o aproximada)**, opcional: se usa cuando tocas **Marcar ubicación aquí** en una tienda, que es
+  también cuando la app la pide. Si ya diste el permiso, un ticket nuevo usa tu última ubicación conocida para
+  preseleccionar la tienda más cercana. Nunca en segundo plano. La app funciona sin ella.
+- **Notificaciones** (Android 13 y posteriores), opcional: para un aviso diario, alrededor de las 9:00, de los
+  productos que probablemente se te están acabando. La app las pide solo cuando activas el aviso en Ajustes. En
+  Android 12 y anteriores el aviso está activado, a menos que lo apagues en Ajustes.
+- **Internet, estado de la red y estado del Wi-Fi**: para el mapa. El permiso de Wi-Fi viene con la biblioteca del
+  mapa, que lo usa para revisar la conexión. No se usa para saber dónde estás.
+- **Ejecutar al iniciar, mantener activo y servicio en primer plano**: los agrega la biblioteca WorkManager de Android
+  para que la revisión diaria de sugerencias conserve su horario después de reiniciar el teléfono. La app no ejecuta
+  nada visible en segundo plano.
+- **Fotos:** las fotos de productos usan la app de cámara de tu teléfono o el selector de fotos del sistema, así que
+  la app no tiene permiso de cámara ni de fotos. Solo la foto que tomas o eliges llega a la app.
+- **Archivos:** exportar a CSV usa el selector de archivos de Android. La app solo escribe los archivos que eliges,
+  donde los eliges.
+
+## Widget de la pantalla de inicio
+
+Si agregas el widget, muestra los artículos pendientes de tu lista de compras en tu pantalla de inicio, donde
+cualquiera que vea tu teléfono puede leerlos.
+
+## Respaldos
+
+- El **respaldo automático en la nube** de Android está **desactivado** para Shopping Butler, así que nada se va a tu
+  cuenta de Google.
+- En Android 12 y posteriores, si cambias de celular con la **transferencia entre dispositivos** de Android, los datos
+  y las fotos de la app pueden pasar al nuevo. En Android 11 y anteriores no pasan.
+- Los archivos CSV que exportas se guardan donde elijas, por ejemplo Google Drive. Ahí los maneja ese servicio según
+  sus propias condiciones de privacidad.
+
+## Tu control
+
+Puedes editar o borrar cualquiera de tus datos, exportar tus tickets y productos a CSV, apagar el aviso diario en
+Ajustes y quitar el permiso de ubicación o de notificaciones en los ajustes de Android cuando quieras. Al desinstalar
+Shopping Butler, o al borrar su almacenamiento en los ajustes de Android, se borra todo lo que guardó en el teléfono.
+Los archivos que exportaste a otro lugar se quedan ahí.
+
+## Niños
+
+Shopping Butler es una app de uso general y no está dirigida a niños. No recopila datos personales de nadie.
+
+## Cambios
+
+Si esta política cambia, la nueva versión se publica en esta página con una nueva fecha de vigencia.
+
+## Contacto
+
+Dudas sobre privacidad: [jltorres@mexicomail.com](mailto:jltorres@mexicomail.com)

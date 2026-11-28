@@ -42,6 +42,7 @@ details:
   Platform: Android
   Requires: Android 8.0 or later
   Languages: Español, English
+  Price: Free
 ---
 Shopping Butler turns the grocery tickets you enter into a price history for every product, then uses it to build
 your shopping list, suggest what you're running out of, show where your list is cheapest and track your spending

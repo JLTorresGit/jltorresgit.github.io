@@ -6,7 +6,7 @@ permalink: /AccountsManager/
 order: 2
 platform: Android
 status: Coming soon
-version: 0.1.0
+version: 1.0.0
 color: "#006a60"
 icon: /assets/apps/AccountsManager/icon.png
 tagline: Keep track of your accounts, deposits, withdrawals and transfers.
@@ -40,7 +40,14 @@ features:
     text: Archive old months into summaries, fix many transactions at once, import and export CSV files, and make manual or automatic backups to a folder you choose.
   - title: Widget, shortcuts and tablets
     text: A home-screen widget with your balance, launcher shortcuts to add transactions, and layouts for tablets and foldables.
-screenshots: []       # - /assets/apps/AccountsManager/screen-1.png
+screenshots:
+  - /assets/apps/AccountsManager/screen-1-home.jpg
+  - /assets/apps/AccountsManager/screen-2-transactions.jpg
+  - /assets/apps/AccountsManager/screen-3-accounts.jpg
+  - /assets/apps/AccountsManager/screen-4-report.jpg
+  - /assets/apps/AccountsManager/screen-5-balance.jpg
+  - /assets/apps/AccountsManager/screen-6-map.jpg
+  - /assets/apps/AccountsManager/screen-7-new-transaction.jpg
 details:
   Platform: Android
   Requires: Android 8.0 or later

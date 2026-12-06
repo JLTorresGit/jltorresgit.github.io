@@ -22,7 +22,7 @@ highlights:
   - Your data stays on your phone
 features:
   - title: Log what you wore
-    text: Pick today's items or wear a favorite outfit with one tap. Each use counts for the outfit and for every item in it.
+    text: Pick today's items or wear a favorite outfit with one tap. Each use counts for the outfit and for every item in it. Forgot something? Edit the log later.
   - title: Suggestions that rotate
     text: Pick an item and Rota suggests what goes with it, favorites first and then what you haven't worn lately. Laundry is left out until it's done.
   - title: Your wardrobe
@@ -37,7 +37,14 @@ features:
     text: Back up to a file you choose, such as Google Drive, and restore it on a new phone. A safety copy is taken before every restore.
   - title: Made for daily use
     text: Undo after deletes, launcher shortcuts, open shared CSV and backup files, dark theme and wallpaper colors, English and Spanish.
-screenshots: []       # - /assets/apps/Rota/screen-1.png
+screenshots:
+  - /assets/apps/Rota/screen-1-today.jpg
+  - /assets/apps/Rota/screen-2-builder.jpg
+  - /assets/apps/Rota/screen-3-items.jpg
+  - /assets/apps/Rota/screen-4-item.jpg
+  - /assets/apps/Rota/screen-5-reports.jpg
+  - /assets/apps/Rota/screen-6-calendar.jpg
+  - /assets/apps/Rota/screen-7-backup.jpg
 details:
   Platform: Android
   Requires: Android 8.0 or later

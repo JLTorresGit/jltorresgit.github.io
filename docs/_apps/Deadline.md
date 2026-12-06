@@ -30,14 +30,19 @@ features:
   - title: Statistics
     text: For each job and overall, how often it gets done on time, the average delay, a chart per month and the jobs most often late.
   - title: Details that help
-    text: Notes, a place, an effort estimate in minutes and up to 10 pictures per job, from the camera or the gallery.
+    text: Notes, a place (with suggestions from places you used before), an effort estimate in minutes and up to 10 pictures per job, from the camera or the gallery.
   - title: Reminders you choose
     text: An optional daily summary and due-day reminders. Deadline asks for notifications only when you turn one on.
   - title: Works with your spreadsheet
     text: Import a list from a CSV file, and export your jobs and history back to CSV with the same columns.
   - title: Backup on your terms
     text: Save one ZIP file with everything, pictures included, where you choose, and restore it on a new phone. A restore can be undone.
-screenshots: []       # - /assets/apps/Deadline/screen-1.png
+screenshots:
+  - /assets/apps/Deadline/screen-1-tasks.jpg
+  - /assets/apps/Deadline/screen-2-detail.jpg
+  - /assets/apps/Deadline/screen-3-dueat.jpg
+  - /assets/apps/Deadline/screen-4-calendar.jpg
+  - /assets/apps/Deadline/screen-5-stats.jpg
 details:
   Platform: Android
   Requires: Android 8.0 or later

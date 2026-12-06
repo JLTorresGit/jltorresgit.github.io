@@ -6,7 +6,7 @@ permalink: /GasControl/
 order: 1
 platform: Android
 status: Coming soon
-version: 0.1.0
+version: 1.0.0
 color: "#9a4600"
 icon: /assets/apps/GasControl/icon.png
 tagline: Keep track of fuel loads, vehicle expenses and maintenance.
@@ -36,7 +36,13 @@ features:
     text: Backup files, automatic backups to a folder you choose, and CSV export for spreadsheets.
   - title: Several vehicles
     text: Each vehicle with its own units (km or mi; liters, US or imperial gallons) and currency.
-screenshots: []       # - /assets/apps/GasControl/screen-1.png
+screenshots:
+  - /assets/apps/GasControl/screen-1-home.jpg
+  - /assets/apps/GasControl/screen-2-add-load.jpg
+  - /assets/apps/GasControl/screen-3-statistics.jpg
+  - /assets/apps/GasControl/screen-4-graphs.jpg
+  - /assets/apps/GasControl/screen-5-maintenance.jpg
+  - /assets/apps/GasControl/screen-6-map.jpg
 details:
   Platform: Android
   Requires: Android 8.0 or later

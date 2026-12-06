@@ -6,7 +6,7 @@ app: ShoppingButler
 
 # Shopping Butler — Privacy policy
 
-*Effective November 27, 2026* · [Español](#shopping-butler--política-de-privacidad)
+*Effective November 29, 2026* · [Español](#shopping-butler--política-de-privacidad)
 
 Shopping Butler is an Android app that records your grocery tickets, keeps each product's price history and builds
 your shopping list from what you usually buy. It was made by one developer and keeps your data on your phone. It has
@@ -20,7 +20,8 @@ Everything you enter stays **on your phone**, in the app's private storage:
 - your products and categories: name, brand, size, category, barcodes, other names and photos,
 - your tickets: date, store, items, quantities, prices, discounts and notes,
 - your shopping list, monthly budgets, price alerts and your answers to suggestions (snoozed or don't suggest),
-- your settings: the daily notice, the price-alert percentage and how the list is grouped,
+- your settings: the daily notices, the price-alert percentage, how the list is grouped, the theme, colors and
+  language, and the map address,
 - map tiles already downloaded, kept as a cache so the map loads faster.
 
 The app makes no automatic copies of your data, and nothing is cleared when you close it.
@@ -29,9 +30,11 @@ Shopping Butler has **no account and no server**. Nothing you enter is sent to t
 
 ## Network, ads and analytics
 
-- The app uses the internet **only to show the store map**. It downloads the map from
-  [OpenFreeMap](https://openfreemap.org) (`tiles.openfreemap.org`), which receives your IP address and the area of the
-  map you are looking at, never your data.
+- The app uses the internet **only for the store map and for store addresses**.
+- The map comes from [OpenFreeMap](https://openfreemap.org) (`tiles.openfreemap.org`), or from another map address you
+  set in Settings. That service receives your IP address and the area of the map you are looking at, never your data.
+- When you mark the location of a store that has no address, your phone's address service (Android's **Geocoder**,
+  usually provided by Google and online) receives that spot and returns its street address. Nothing else is sent.
 - The barcode scanner and your location come from **Google Play services** on your phone. Google may download the
   scanner the first time you use it. The app receives only the scanned code. Google handles this under its own terms.
 - **Adding items by voice** hands the recording to your phone's speech recognition service, which returns the text.
@@ -43,12 +46,13 @@ Shopping Butler has **no account and no server**. Nothing you enter is sent to t
 ## Permissions
 
 - **Location (precise or approximate)**, optional: used when you tap **Mark location here** on a store, which is
-  also when the app asks for it. If you already allowed it, a new ticket uses your last known position to preselect
+  also when the app explains why and asks for it. If you already allowed it, a new ticket uses your last known position to preselect
   the nearest store. Never in the background. The app works without it.
 - **Notifications** (Android 13 and later), optional: for a daily notice, around 9:00, about products you are
-  probably running out of. The app asks for it only when you turn the notice on in Settings. On Android 12 and earlier
-  the notice is on unless you turn it off in Settings.
-- **Internet, network state and Wi-Fi state**: for the map. The Wi-Fi permission comes with the map library, which
+  probably running out of and price rises you haven't looked at yet. Each notice has its own switch in Settings. The
+  app explains why and asks for the permission only when you turn a notice on. On Android 12 and earlier the notices
+  are on unless you turn them off in Settings.
+- **Internet, network state and Wi-Fi state**: for the map and store addresses. The Wi-Fi permission comes with the map library, which
   uses it to check the connection. It isn't used to find where you are.
 - **Run at startup, keep awake and foreground service**: added by Android's WorkManager library so the daily check
   for suggestions keeps its schedule after a restart. The app doesn't run anything visible in the background.
@@ -71,7 +75,7 @@ phone can read them.
 
 ## Your control
 
-You can edit or delete any of your data, export your tickets and products to CSV, turn the daily notice off in
+You can edit or delete any of your data, export your tickets and products to CSV, turn the daily notices off in
 Settings and remove the location or notification permission in Android's settings at any time. Uninstalling
 Shopping Butler, or clearing its storage in Android's settings, deletes everything it stored on the phone. Files you
 exported elsewhere stay where you saved them.
@@ -92,7 +96,7 @@ Questions about privacy: [jltorres@mexicomail.com](mailto:jltorres@mexicomail.co
 
 # Shopping Butler — Política de privacidad
 
-*Vigente desde el 27 de noviembre de 2026* · [English](#shopping-butler--privacy-policy)
+*Vigente desde el 29 de noviembre de 2026* · [English](#shopping-butler--privacy-policy)
 
 Shopping Butler es una app para Android que registra tus tickets del súper, guarda el historial de precios de cada
 producto y arma tu lista de compras según lo que sueles comprar. La hizo un solo desarrollador y guarda tus datos en
@@ -107,7 +111,8 @@ Todo lo que capturas se queda **en tu teléfono**, en el almacenamiento privado 
 - tus tickets: fecha, tienda, artículos, cantidades, precios, descuentos y notas,
 - tu lista de compras, presupuestos mensuales, alertas de precio y tus respuestas a las sugerencias (pospuestas o no
   sugerir),
-- tus ajustes: el aviso diario, el porcentaje de alerta de precio y cómo se agrupa la lista,
+- tus ajustes: los avisos diarios, el porcentaje de alerta de precio, cómo se agrupa la lista, el tema, los colores y
+  el idioma, y la dirección del mapa,
 - los mosaicos del mapa que ya se descargaron, guardados como caché para que el mapa cargue más rápido.
 
 La app no hace copias automáticas de tus datos y no borra nada al cerrarla.
@@ -116,9 +121,12 @@ Shopping Butler **no tiene cuentas ni servidor**. Nada de lo que capturas se env
 
 ## Red, anuncios y analíticas
 
-- La app usa internet **solo para mostrar el mapa de tiendas**. Descarga el mapa de
-  [OpenFreeMap](https://openfreemap.org) (`tiles.openfreemap.org`), que recibe tu dirección IP y la zona del mapa que
-  estás viendo, nunca tus datos.
+- La app usa internet **solo para el mapa de tiendas y para las direcciones de las tiendas**.
+- El mapa se descarga de [OpenFreeMap](https://openfreemap.org) (`tiles.openfreemap.org`), o de otra dirección de mapa
+  que pongas en Ajustes. Ese servicio recibe tu dirección IP y la zona del mapa que estás viendo, nunca tus datos.
+- Al marcar la ubicación de una tienda que no tiene dirección, el servicio de direcciones de tu teléfono (el
+  **Geocoder** de Android, normalmente de Google y en línea) recibe ese punto y regresa su dirección. No se envía nada
+  más.
 - El escáner de códigos de barras y tu ubicación los proporciona **Google Play services** en tu teléfono. Google puede
   descargar el escáner la primera vez que lo usas. La app solo recibe el código escaneado. Google lo maneja según sus
   propias condiciones.
@@ -132,12 +140,13 @@ Shopping Butler **no tiene cuentas ni servidor**. Nada de lo que capturas se env
 ## Permisos
 
 - **Ubicación (precisa o aproximada)**, opcional: se usa cuando tocas **Marcar ubicación aquí** en una tienda, que es
-  también cuando la app la pide. Si ya diste el permiso, un ticket nuevo usa tu última ubicación conocida para
+  también cuando la app explica para qué y la pide. Si ya diste el permiso, un ticket nuevo usa tu última ubicación conocida para
   preseleccionar la tienda más cercana. Nunca en segundo plano. La app funciona sin ella.
 - **Notificaciones** (Android 13 y posteriores), opcional: para un aviso diario, alrededor de las 9:00, de los
-  productos que probablemente se te están acabando. La app las pide solo cuando activas el aviso en Ajustes. En
-  Android 12 y anteriores el aviso está activado, a menos que lo apagues en Ajustes.
-- **Internet, estado de la red y estado del Wi-Fi**: para el mapa. El permiso de Wi-Fi viene con la biblioteca del
+  productos que probablemente se te están acabando y de los aumentos de precio que todavía no has visto. Cada aviso
+  tiene su propio interruptor en Ajustes. La app explica para qué y pide el permiso solo cuando activas un aviso. En
+  Android 12 y anteriores los avisos están activados, a menos que los apagues en Ajustes.
+- **Internet, estado de la red y estado del Wi-Fi**: para el mapa y las direcciones de las tiendas. El permiso de Wi-Fi viene con la biblioteca del
   mapa, que lo usa para revisar la conexión. No se usa para saber dónde estás.
 - **Ejecutar al iniciar, mantener activo y servicio en primer plano**: los agrega la biblioteca WorkManager de Android
   para que la revisión diaria de sugerencias conserve su horario después de reiniciar el teléfono. La app no ejecuta
@@ -163,7 +172,7 @@ cualquiera que vea tu teléfono puede leerlos.
 
 ## Tu control
 
-Puedes editar o borrar cualquiera de tus datos, exportar tus tickets y productos a CSV, apagar el aviso diario en
+Puedes editar o borrar cualquiera de tus datos, exportar tus tickets y productos a CSV, apagar los avisos diarios en
 Ajustes y quitar el permiso de ubicación o de notificaciones en los ajustes de Android cuando quieras. Al desinstalar
 Shopping Butler, o al borrar su almacenamiento en los ajustes de Android, se borra todo lo que guardó en el teléfono.
 Los archivos que exportaste a otro lugar se quedan ahí.

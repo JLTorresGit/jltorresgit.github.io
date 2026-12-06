@@ -16,7 +16,7 @@ links:
   source: ""
 highlights:
   - No account or server
-  - Internet only for the store map
+  - Internet only for the map and store addresses
   - Location only when you mark a store
   - No ads, analytics or tracking
   - Your data stays on your phone
@@ -26,7 +26,7 @@ features:
   - title: A shopping list that knows you
     text: Add items as text, from your products, by voice or with a barcode. Duplicates are caught, and the list groups items by priority or category.
   - title: Suggestions
-    text: Learns how often you buy each product and suggests what you're probably running out of. Add, snooze or never suggest each one, with an optional daily notice.
+    text: Learns how often you buy each product and suggests what you're probably running out of. Add, snooze or never suggest each one, or add them all from the optional daily notice.
   - title: Where it's cheapest
     text: Compares your pending list against the latest prices you paid at each store and shows the best option.
   - title: Reports and budgets
@@ -34,7 +34,7 @@ features:
   - title: Price alerts
     text: Flags products whose price went up more than the percentage you choose.
   - title: Stores on a map
-    text: Mark a store's location while you're there and see your stores on an OpenStreetMap map.
+    text: Mark a store's location while you're there, get its address filled in, and see your stores on an OpenStreetMap map.
   - title: Home-screen widget and CSV export
     text: Keep your pending items on the home screen, and export your tickets and products to CSV files.
 screenshots: []       # - /assets/apps/ShoppingButler/screen-1.png
@@ -48,4 +48,4 @@ Shopping Butler turns the grocery tickets you enter into a price history for eve
 your shopping list, suggest what you're running out of, show where your list is cheapest and track your spending
 against a budget.
 
-Your data stays on your phone, with no account, ads or analytics. The app goes online only to show the store map.
+Your data stays on your phone, with no account, ads or analytics. The app goes online only for the store map and to look up a store's address.

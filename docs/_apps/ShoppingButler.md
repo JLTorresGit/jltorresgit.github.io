@@ -36,7 +36,7 @@ features:
   - title: Stores and spending on a map
     text: Mark a store's location while you're there and get its address filled in. See your stores and where your money went on an OpenStreetMap map. Saving where you buy is optional.
   - title: Backups and daily comforts
-    text: Back up to a file you choose or daily or weekly to a folder you pick, with a safety copy before every restore and product merge. Undo, Recently deleted, launcher shortcuts, a home-screen widget, CSV export, dark theme, Spanish and English.
+    text: Back up to a file you choose or daily or weekly to a folder you pick, with a safety copy before every restore and product merge. Undo, Recently deleted, launcher shortcuts, a home-screen widget, CSV import and export, tablet and foldable layouts, dark theme, Spanish and English.
 screenshots:
   - /assets/apps/ShoppingButler/screen-1-home.jpg
   - /assets/apps/ShoppingButler/screen-2-list.jpg

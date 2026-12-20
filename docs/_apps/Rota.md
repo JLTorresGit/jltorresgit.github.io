@@ -6,7 +6,7 @@ permalink: /Rota/
 order: 3
 platform: Android
 status: Coming soon
-version: 1.3.0
+version: 1.4.0
 color: "#4355B9"      # The launcher icon's indigo
 icon: /assets/apps/Rota/icon.png
 tagline: Keep track of how often you wear your clothes, so your whole wardrobe gets its turn.
@@ -17,7 +17,7 @@ links:
 highlights:
   - No account or server
   - No internet access
-  - No permissions
+  - Never asks for permissions
   - No ads, analytics or tracking
   - Your data stays on your phone
 features:
@@ -34,7 +34,7 @@ features:
   - title: Works with your spreadsheet
     text: Import your clothes list from CSV files and export it back with the same columns, including times used and last worn.
   - title: Backup on your terms
-    text: Back up to a file you choose, such as Google Drive, and restore it on a new phone. A safety copy is taken before every restore.
+    text: Back up to a file you choose, such as Google Drive, or automatically to a folder on your phone every day, week or month. See what a backup holds before restoring it; a safety copy is taken first.
   - title: Made for daily use
     text: Undo after deletes, launcher shortcuts, open shared CSV and backup files, dark theme and wallpaper colors, English and Spanish.
 screenshots:

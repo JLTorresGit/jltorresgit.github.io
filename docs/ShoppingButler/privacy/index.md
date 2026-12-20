@@ -6,7 +6,7 @@ app: ShoppingButler
 
 # Shopping Butler — Privacy policy
 
-*Effective December 7, 2026* · [Español](#shopping-butler--política-de-privacidad)
+*Effective December 20, 2026* · [Español](#shopping-butler--política-de-privacidad)
 
 Shopping Butler is an Android app that records your grocery tickets, keeps each product's price history and builds
 your shopping list from what you usually buy. It was made by one developer and keeps your data on your phone. It has
@@ -83,11 +83,15 @@ phone can read them.
 - Android's automatic **cloud backup is turned off** for Shopping Butler, so nothing goes to your Google account.
 - On Android 12 and later, when you move to a new phone with Android's **device-to-device transfer**, the app's data
   and photos can move with it. On Android 11 and earlier they don't.
-- You can **create a backup**: a .zip file with your data, settings and photos, saved where you choose. If you turn
-  on **automatic backup**, it is written to the folder you choose, daily or weekly, keeping the newest 5. Backups
-  aren't encrypted, so keep them somewhere you trust.
+- You can **create a backup**: a .zip file with your data and settings, and your photos unless you turn off
+  "Include photos", saved where you choose. If you turn on **automatic backups**, they are written to the folder you
+  choose, daily, weekly or monthly, keeping the newest 3, 5, 10 or 20 (5 unless you change it). Only automatic
+  backups are ever deleted from that folder, never one you saved yourself. Backups aren't encrypted, so keep them
+  somewhere you trust.
+- Opening a backup from another app (Files, an email) only reads it to show what it holds; nothing changes until you
+  tap Restore.
 - Before restoring a backup, merging products or importing a CSV, the app keeps a **safety copy** in its private
-  storage (the newest 5), deleted with the app.
+  storage (the newest 5, with the photos they need kept once), deleted with the app.
 - CSV files and backups you save are kept where you choose, for example Google Drive. Once there, they are handled
   by that service under its own privacy terms.
 
@@ -114,7 +118,7 @@ Questions about privacy: [jltorres@mexicomail.com](mailto:jltorres@mexicomail.co
 
 # Shopping Butler — Política de privacidad
 
-*Vigente desde el 7 de diciembre de 2026* · [English](#shopping-butler--privacy-policy)
+*Vigente desde el 20 de diciembre de 2026* · [English](#shopping-butler--privacy-policy)
 
 Shopping Butler es una app para Android que registra tus tickets del súper, guarda el historial de precios de cada
 producto y arma tu lista de compras según lo que sueles comprar. La hizo un solo desarrollador y guarda tus datos en
@@ -198,11 +202,16 @@ cualquiera que vea tu teléfono puede leerlos.
   cuenta de Google.
 - En Android 12 y posteriores, si cambias de celular con la **transferencia entre dispositivos** de Android, los datos
   y las fotos de la app pueden pasar al nuevo. En Android 11 y anteriores no pasan.
-- Puedes **crear un respaldo**: un archivo .zip con tus datos, ajustes y fotos, guardado donde elijas. Si activas el
-  **respaldo automático**, se escribe en la carpeta que elijas, cada día o cada semana, y se guardan los 5 más
-  recientes. Los respaldos no están cifrados: guárdalos en un lugar de confianza.
+- Puedes **crear un respaldo**: un archivo .zip con tus datos y ajustes, y tus fotos si no apagas «Incluir fotos»,
+  guardado donde elijas. Si activas los **respaldos automáticos**, se escriben en la carpeta que elijas, cada día,
+  semana o mes, y se conservan los 3, 5, 10 o 20 más recientes (5 si no lo cambias). De esa carpeta solo se borran
+  respaldos automáticos, nunca uno que guardaste tú. Los respaldos no están cifrados: guárdalos en un lugar de
+  confianza.
+- Abrir un respaldo desde otra app (Archivos, un correo) solo lo lee para mostrarte qué contiene; nada cambia hasta
+  que tocas Restaurar.
 - Antes de restaurar un respaldo, combinar productos o importar un CSV, la app guarda una **copia de seguridad** en
-  su almacenamiento privado (las 5 más recientes), que se borra junto con la app.
+  su almacenamiento privado (las 5 más recientes, con las fotos que necesitan guardadas una sola vez), que se borra
+  junto con la app.
 - Los archivos CSV y los respaldos que guardas quedan donde elijas, por ejemplo Google Drive. Ahí los maneja ese
   servicio según sus propias condiciones de privacidad.
 
